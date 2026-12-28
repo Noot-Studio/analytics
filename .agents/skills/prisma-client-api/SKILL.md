@@ -4,7 +4,7 @@ description: Prisma Client API reference covering model queries, filters, operat
 license: MIT
 metadata:
   author: prisma
-  version: "7.6.0"
+  version: "7.9.1"
 ---
 
 # Prisma Client API Reference
@@ -207,9 +207,9 @@ references/client-methods.md     - $connect, $disconnect, $on, $extends
 
 ## Resources
 
-- [Prisma Client API Reference](https://www.prisma.io/docs/orm/reference/prisma-client-reference)
-- [CRUD Operations](https://www.prisma.io/docs/orm/prisma-client/queries/crud)
-- [Filtering and Sorting](https://www.prisma.io/docs/orm/prisma-client/queries/filtering-and-sorting)
+- [Prisma Client API Reference](https://www.prisma.io/docs/orm/v7/reference/prisma-client-reference)
+- [CRUD Operations](https://www.prisma.io/docs/orm/v7/prisma-client/queries/crud)
+- [Filtering and Sorting](https://www.prisma.io/docs/orm/v7/prisma-client/queries/filtering-and-sorting)
 
 ## How to Use
 
